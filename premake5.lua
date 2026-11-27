@@ -22,7 +22,7 @@ project "ImGui"
     {
         ".",
         "backends",
-        "%{wks.location}/DjentGenerator/vendor/glfw/include",
+        "%{wks.location}/Nebula/vendor/glfw/include",
         "%{os.getenv('VULKAN_SDK')}/Include"
     }
 
